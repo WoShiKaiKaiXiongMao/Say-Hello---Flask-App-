@@ -1,0 +1,145 @@
+:root {
+  --bg-color: #fcd7f5;
+  --card-bg: yellow;
+  --primary: #2563eb;
+  --primary-dark: #1e4ed8;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border: #d1d5db;
+  --radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    width: 700px;
+    min-height: 400px;
+    background: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.title {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 15px;
+}
+
+.card h1 {
+    font-family: 'Sour Gummy', cursive;
+}
+
+.card p, .card ul {
+    margin: 5px 0;
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.row {
+    margin-top: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+input, select {
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+/* From Uiverse.io by barisdogansutcu */
+button {
+  padding: 17px 40px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+button:hover {
+  letter-spacing: 3px;
+  background-color: #eb3474;
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+button:active {
+  letter-spacing: 3px;
+  background-color: #eb3474;
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+/* From Uiverse.io by vikiWayne */
+.btn{
+  padding: 1em 2em;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #eb3474;
+  transition: all 1000ms;
+  font-size: 13.5px;
+  position: relative;
+  overflow: hidden;
+  outline: 2px solid #eb3474;
+}
+
+btn:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+  outline: 2px solid #70bdca;
+  box-shadow: 4px 5px 17px -4px #268391;
+}
+
+btn::before {
+  content: "";
+  position: absolute;
+  left: -50px;
+  top: 0;
+  width: 0;
+  height: 100%;
+  background-color: #2c9caf;
+  transform: skewX(45deg);
+  z-index: -1;
+  transition: width 1000ms;
+}
+
+btn:hover::before {
+  width: 250%;
+}
